@@ -19,7 +19,7 @@ export default function Navbar({ name, initials }) {
       let current = "home";
       for (const link of navLinks) {
         const section = document.getElementById(link.id);
-        if (section && section.offsetTop - 150 <= scrollY) current = link.id;
+        if (section && section.offsetTop - 130 <= scrollY) current = link.id;
       }
       setActive(current);
       frame = 0;
@@ -56,7 +56,6 @@ export default function Navbar({ name, initials }) {
           <span className="brand-mark" aria-hidden="true">{initials}</span>
           <span className="brand-text">
             <strong>{name}</strong>
-            <small>Personal Portfolio</small>
           </span>
           <span className="sr-only">Back to top</span>
         </a>

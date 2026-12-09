@@ -184,7 +184,6 @@ input {
 .section {
   position: relative;
   padding: clamp(72px, 9vw, 112px) 0;
-  scroll-margin-top: 88px;
 }
 
 .section-head {
@@ -311,13 +310,6 @@ input {
   font-size: 0.96rem;
   font-weight: 600;
   letter-spacing: -0.01em;
-}
-
-.brand-text small {
-  color: var(--muted);
-  font-size: 0.66rem;
-  letter-spacing: 0.11em;
-  text-transform: uppercase;
 }
 
 .nav-links {
@@ -2125,10 +2117,6 @@ a.contact-item:hover {
 }
 
 @media (max-width: 560px) {
-  .brand-text small {
-    display: none;
-  }
-
   .brand-text strong {
     font-size: 0.9rem;
   }
